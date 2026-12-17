@@ -716,4 +716,5 @@ with tab4:
 
 st.caption(f"Model: {best_name} for {ticker} · Data: {data_source} · "
            f"Features: 10 (top 10 by permutation importance, v3 notebook) · Execution lag: {execution_lag} day(s)."
+           
            f"A probabilistic machine-learning model producing technical signals only, not investment advice. It does not analyse fundamentals, news, human psychology or market sentiment, and it cannot anticipate black-swan events, unexpected events, earnings surprises, regulatory or legal developments, or any other unforeseen shock. Past backtest performance does not guarantee future results. Any decision to trade, and any resulting profit or loss, is entirely your own responsibility. ")
