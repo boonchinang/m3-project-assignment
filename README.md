@@ -52,7 +52,7 @@ Then open http://localhost:8501 in your browser.
 This is just information, not investment advice. Educational project only.
 
 - **Machine learning, probabilistic.** The model outputs probabilities for Buy / Hold / Sell, not certainties. Past backtest performance does not guarantee future results.
-- **Technical signals only.** The model uses only historical price and volume features. It does not analyse fundamentals (earnings, revenue, valuation, balance sheet), news, analyst views, or market sentiment.
+- **Technical signals only.** The model uses only historical price and volume features. It does not analyse fundamentals (earnings, revenue, valuation, balance sheet), news, analyst views, human psychology or market sentiment.
 - **No protection against unexpected events.** The model cannot anticipate black-swan events, earnings surprises, regulatory or legal developments, geopolitical events, market halts, liquidity shocks, or any other unexpected event.
 - **Test-set results.** Thresholds and model selection were made using the same test period the backtest is measured on, so the backtest is a test-set result, not a validated out-of-sample return.
 - **You decide.** Any decision to trade, and any resulting profit or loss, is entirely your own responsibility.
