@@ -99,13 +99,14 @@ class XGBoostShifted(BaseEstimator, ClassifierMixin):
 # ---------------------------------------------------------------------------
 # Page + sidebar — the ticker comes from here and nowhere else
 # ---------------------------------------------------------------------------
+
 st.markdown(
     """
     <style>
     [data-testid="stToolbar"] {
         visibility: hidden;
     }
-    header {
+    header[data-testid="stHeader"] {
         visibility: hidden;
     }
     </style>
