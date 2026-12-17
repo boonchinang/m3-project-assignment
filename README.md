@@ -2,7 +2,7 @@
 
 An interactive dashboard that uses machine learning to predict whether a stock's return over the next few trading days will be a **Buy**, **Hold**, or **Sell** — and backtests the resulting trading signals against buy-and-hold.
 
-Live app: https://boon-ml-technical-trading.streamlit.app/
+Live app: https://minimal-ml-technical-trading-model.streamlit.app/
 
 ## What it does
 
