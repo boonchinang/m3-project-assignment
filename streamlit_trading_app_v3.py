@@ -26,7 +26,6 @@ Install first: pip install -r requirements-v3-top10.txt
 """
 
 import datetime
-
 import numpy as np
 import pandas as pd
 import plotly.express as px
@@ -100,6 +99,19 @@ class XGBoostShifted(BaseEstimator, ClassifierMixin):
 # ---------------------------------------------------------------------------
 # Page + sidebar — the ticker comes from here and nowhere else
 # ---------------------------------------------------------------------------
+st.markdown(
+    """
+    <style>
+    [data-testid="stToolbar"] {
+        visibility: hidden;
+    }
+    header {
+        visibility: hidden;
+    }
+    </style>
+    """,
+    unsafe_allow_html=True
+)
 st.set_page_config(page_title="ML Trading Model Dashboard", page_icon="📈",
                    layout="wide", initial_sidebar_state="expanded")
 
