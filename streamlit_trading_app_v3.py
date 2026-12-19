@@ -121,23 +121,23 @@ ticker = st.sidebar.text_input("Stock Ticker", value="TSLA").strip().upper()
 
 col_d1, col_d2 = st.sidebar.columns(2)
 with col_d1:
-    start_date = st.date_input("Start Date", value=datetime.date(2017, 1, 1))
+    start_date = st.date_input("Start Date", value=datetime.date(2023, 1, 1))
 with col_d2:
     end_date = st.date_input("End Date", value=datetime.date.today())
 col_d3, col_d4 = st.sidebar.columns(2)
 with col_d3:
-    val_start = st.date_input("Validation Starts", value=datetime.date(2021, 1, 1))
+    val_start = st.date_input("Validation Starts", value=datetime.date(2025, 1, 1))
 with col_d4:
-    test_start = st.date_input("Test Starts", value=datetime.date(2023, 1, 1))
+    test_start = st.date_input("Test Starts", value=datetime.date(2026, 4, 1))
 
 st.sidebar.markdown("---")
 st.sidebar.subheader("🎯 Target Definition")
-future_period = st.sidebar.slider("Look-Ahead Horizon (Trading Days)", 1, 60, 30)
+future_period = st.sidebar.slider("Look-Ahead Horizon (Trading Days)", 1, 60, 2)
 col_t1, col_t2 = st.sidebar.columns(2)
 with col_t1:
-    buy_threshold_pct = st.number_input("Buy Thresh (%)", 0.0, 50.0, 6.0, 0.5)
+    buy_threshold_pct = st.number_input("Buy Thresh (%)", 0.0, 50.0, 2.0, 0.5)
 with col_t2:
-    sell_threshold_pct = st.number_input("Sell Thresh (%)", -50.0, 0.0, -6.0, 0.5)
+    sell_threshold_pct = st.number_input("Sell Thresh (%)", -50.0, 0.0, -3.0, 0.5)
 buy_threshold = buy_threshold_pct / 100.0
 sell_threshold = sell_threshold_pct / 100.0
 
@@ -153,7 +153,7 @@ model_choice = st.sidebar.selectbox(
 confidence = st.sidebar.slider("Confidence Threshold", 0.34, 0.70, 0.45, 0.01,
     help="A Buy/Sell signal is issued only if its class probability is at least this.")
 auto_threshold = st.sidebar.checkbox(
-    "Auto-tune confidence threshold on validation", value=False,
+    "Auto-tune confidence threshold on validation", value=True,
     help="Sweeps 0.34–0.70 on validation and picks the threshold with the best Sharpe (min. 6 trades).")
 run_tuning = st.sidebar.checkbox(
     "Run hyperparameter tuning (GridSearchCV, slow)", value=False,
